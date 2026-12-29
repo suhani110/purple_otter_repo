@@ -33,7 +33,9 @@ class Scratch3OperatorsBlocks {
             operator_contains: this.contains,
             operator_mod: this.mod,
             operator_round: this.round,
-            operator_mathop: this.mathop
+            operator_mathop: this.mathop,
+            operator_square: this.square,
+            operator_squareroot: this.squareRoot
         };
     }
 
@@ -126,6 +128,15 @@ class Scratch3OperatorsBlocks {
 
     round (args) {
         return Math.round(Cast.toNumber(args.NUM));
+    }
+
+    square (args) {
+        const n = Cast.toNumber(args.NUM);
+        return n * n;
+    }
+
+    squareRoot (args) {
+        return Math.sqrt(Cast.toNumber(args.NUM));
     }
 
     mathop (args) {

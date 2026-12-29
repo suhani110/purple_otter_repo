@@ -1,4 +1,15 @@
-# scratch-editor: The Scratch Editor Monorepo
+# Task: Square and Square Root blocks
+
+Added two operator blocks: "square of" and "square root of".
+The square root of a negative number shows NaN, as it has no real value.
+
+scratch-blocks, scratch-vm and scratch-gui are now combined in the
+scratch-editor monorepo, so I used it instead of linking three repos.
+
+Run: npm install, npm run build, npm start
+(On Windows the final GUI production build step fails, but npm start works.)
+
+---# scratch-editor: The Scratch Editor Monorepo
 
 If you'd like to use Scratch, please visit the [Scratch website](https://scratch.mit.edu/). You can build your own
 Scratch project by pressing "Create" on that website or by visiting <https://scratch.mit.edu/projects/editor/>.

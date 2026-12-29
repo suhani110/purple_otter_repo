@@ -422,3 +422,23 @@ Blockly.Blocks.operator_mathop = {
     })
   },
 }
+
+Blockly.Blocks.operator_square = {
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: 'square of %1',
+      args0: [{ type: 'input_value', name: 'NUM' }],
+      extensions: ['colours_operators', 'output_number'],
+    })
+  },
+}
+
+Blockly.Blocks.operator_squareroot = {
+  init: function (this: Blockly.Block) {
+    this.jsonInit({
+      message0: 'square root of %1',
+      args0: [{ type: 'input_value', name: 'NUM' }],
+      extensions: ['colours_operators', 'output_number'],
+    })
+  },
+}
